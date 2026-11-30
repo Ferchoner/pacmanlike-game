@@ -66,8 +66,9 @@ El Nivel 1 original (Blueprint v0.1, `level1.json`: 25/20) es solo referencia hi
 - Para funcionalidades grandes usa el flujo spec-driven: `/spec` crea la spec en `specs/` y
   `/spec-impl` implementa una spec con estado Aprobado.
 - Para verificar antes de cerrar una fase: `/verificar-cambio <criterio>` revisa el diff y ejecuta las
-  comprobaciones, y `/verificar-nivel <mapa>` valida un mapa, su progresión y sus recursos. Ambas se
-  apoyan en el agente de solo lectura `revisor-de-cambios` (`.claude/agents/`).
+  mismas comprobaciones que la CI, y `/verificar-nivel <mapa>` valida un mapa, su progresión y sus
+  recursos. Las dos piden una revisión independiente al agente de solo lectura `revisor-de-cambios`
+  (`.claude/agents/`).
 - Antes de declarar una fase terminada: ejecuta build y pruebas, e informa archivos modificados,
   resultados, riesgos y siguiente paso. La CI de GitHub (`.github/workflows/ci.yml`) lo repite en cada PR.
 - Al cerrar una fase, revisa qué documentos de `docs/` y el `README.md` quedaron desfasados.

@@ -4,11 +4,12 @@ Esta guía explica cómo dibujar un nivel nuevo de Search and Run con **Tiled**,
 jugable y probarlo en el juego. Está pensada para aprender: cada paso dice **qué** hacer y
 **por qué** el juego lo necesita así.
 
-> **El Nivel 1 no se edita con Tiled.** Su mapa es el Blueprint v0.1 aprobado
-> (`docs/02_diseno/MAPA_NIVEL_1_APROBADO.txt`) y el juego lo sigue cargando desde
-> `src/data/levels/level1.json`. En `tiled/mapas/nivel1_referencia.json` hay una **copia de
-> referencia** para que veas cómo luce un nivel real en Tiled; si la modificas, una prueba falla
-> a propósito para avisarte.
+> **Todos los niveles de la campaña viven en `tiled/mapas/`** y se registran en `LEVELS`
+> (`src/data/levels/index.ts`). El primero es `comienzo_mazmorras.json`. El Nivel 1 original
+> (Blueprint v0.1, `docs/02_diseno/MAPA_NIVEL_1_APROBADO.txt`, `src/data/levels/level1.json`)
+> ya no se juega: solo se conserva como **referencia histórica** y para las pruebas del traductor.
+> En `tiled/mapas/nivel1_referencia.json` hay una copia suya en formato Tiled para que veas cómo
+> luce un nivel real. No la edites: si la modificas, una prueba falla a propósito para avisarte.
 
 ---
 
